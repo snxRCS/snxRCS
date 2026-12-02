@@ -18,10 +18,8 @@ Hamburg, Germany &nbsp;·&nbsp; [snxrcs.me](https://snxrcs.me) &nbsp;·&nbsp; [t
 I run my own infrastructure — DNS, mail, auth, reverse proxies — the whole stack. If there's a self-hosted alternative, I'm running it. If there isn't, I'm building it.
 
 - 🐧 Linux-native, Docker-first, always-on-the-terminal
-- 🔐 **Security is not an addon, it's a lifestyle** — Zero Trust, mTLS, SSO everywhere
-- 🏗️ Running full self-hosted infra: Proxmox, pfSense, HAProxy, Authentik, grommunio
-- 💡 No licenses. Ever. Open source or I build it myself.
-- ⚡ Uptime graph flatter than my work-life balance.
+- 🔐 **Security is not an addon, it's a lifestyle** — Zero Trust
+
 
 ---
 
