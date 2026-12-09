@@ -40,7 +40,6 @@ I run my own infrastructure — DNS, mail, auth, reverse proxies — the whole s
 
 | Project | What it does |
 |---------|-------------|
-| [**claude-max-api-proxy**](https://github.com/snxRCS/claude-max-api-proxy) | OpenAI-compatible proxy for Claude Max — turns your Anthropic subscription into an API |
 | [**better-npm**](https://github.com/snxRCS/better-npm) | Nginx Proxy Manager fork with LDAP, SSO & 2FA baked in |
 | [**pelican-eggs**](https://github.com/snxRCS/pelican-eggs) | Community Pelican Panel eggs with pre-built GHCR images — no build-from-source required |
 
